@@ -16,7 +16,7 @@ Can be the present cloud-managed solution scalable?  Are you going to have the a
 
 Your handled supplier is a specialist on the cloud agency you are using and certainly will allow you to know whether any changes are happening to this ceremony and also how they can impact what you are doing.  Cloud solutions are updated and modified all of the time, of course in the event that you never have some one doing the search for you personally, you wont be equipped for those changes because they occur.  Cloud-based solutions will demand continuing support and training, which can be some thing which the managed IT companies may deal with.
 
-**Enhancing and Cost Cutting **
+Enhancing and Cost Cutting 
 
 Your cloud-based solution can work, however could it be optimized?  Throughout an MSP, you also can research if there are potential measures, like using one solution such as Microsoft Office 365 in the place of other other, third party solutions.  MSPs are not just proficient at putting up and up to sites that are social -- they truly are also proficient at optimizing those solutions for greater bottom lines.
 
